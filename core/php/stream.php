@@ -18,7 +18,9 @@ function netatmoconnectStreamFetch($_url) {
   $ch = curl_init($_url);
   curl_setopt_array($ch, array(
     CURLOPT_RETURNTRANSFER => true,
-    CURLOPT_CONNECTTIMEOUT => 5,
+    // Certaines box perdent une des deux questions DNS (IPv4 et IPv6) : 5 s d'attente à chaque connexion
+    CURLOPT_IPRESOLVE => CURL_IPRESOLVE_V4,
+    CURLOPT_CONNECTTIMEOUT => 10,
     CURLOPT_TIMEOUT => 15
   ));
   $body = curl_exec($ch);

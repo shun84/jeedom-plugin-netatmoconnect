@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1
+- Correction : images des caméras et photos des personnes absentes quand la résolution DNS IPv6 est lente (connexions à Netatmo en IPv4)
+- Délai de connexion du relais porté de 5 à 10 secondes
+
 ## 0.6
 - Documentation : captures des widgets dans le README (données de démonstration)
 - Aucun changement de fonctionnement du plugin

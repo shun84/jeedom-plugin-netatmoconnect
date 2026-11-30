@@ -1,7 +1,7 @@
 {
   "id": "netatmoconnect",
   "name": "Netatmo Connect",
-  "pluginVersion": "0.6",
+  "pluginVersion": "0.6.1",
   "description": {
     "fr_FR": "Météo, qualité de l'air, chauffage, appareils Home + Control et Home + Security Netatmo via l'API officielle"
   },

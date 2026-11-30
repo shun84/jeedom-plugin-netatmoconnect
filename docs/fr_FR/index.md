@@ -1,6 +1,6 @@
 # Plugin Netatmo Connect
 
-Plugin Jeedom (version 0.6) basé sur l'API officielle Netatmo (https://dev.netatmo.com).
+Plugin Jeedom (version 0.6.1) basé sur l'API officielle Netatmo (https://dev.netatmo.com).
 
 ## Fonctions
 

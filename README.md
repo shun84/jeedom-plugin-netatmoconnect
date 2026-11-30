@@ -4,7 +4,7 @@
 
 Plugin [Jeedom](https://www.jeedom.com) pour les appareils Netatmo et Legrand « with Netatmo » : météo, qualité de l'air, chauffage, climatisation, Home + Control et Home + Security. Il utilise l'[API officielle Netatmo](https://dev.netatmo.com) et fournit des widgets pour PC et mobile.
 
-**Version 0.6** · Jeedom 4.4 ou supérieur · sans dépendance ni démon
+**Version 0.6.1** · Jeedom 4.4 ou supérieur · sans dépendance ni démon
 
 > Projet communautaire, sans lien avec Netatmo, Legrand ou Jeedom.
 

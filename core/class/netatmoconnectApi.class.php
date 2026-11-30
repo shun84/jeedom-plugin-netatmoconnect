@@ -212,6 +212,8 @@ class netatmoconnectApi {
     $ch = curl_init($_url);
     curl_setopt_array($ch, array(
       CURLOPT_RETURNTRANSFER => true,
+      // Même raison que dans stream.php : éviter 5 s d'attente DNS par appel
+      CURLOPT_IPRESOLVE => CURL_IPRESOLVE_V4,
       CURLOPT_CONNECTTIMEOUT => 10,
       CURLOPT_TIMEOUT => 20,
       CURLOPT_HTTPHEADER => $_options['headers']
