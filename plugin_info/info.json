@@ -1,0 +1,18 @@
+{
+  "id": "netatmoconnect",
+  "name": "Netatmo Connect",
+  "pluginVersion": "0.5",
+  "description": {
+    "fr_FR": "Météo, qualité de l'air, chauffage, appareils Home + Control et Home + Security Netatmo via l'API officielle"
+  },
+  "licence": "AGPL",
+  "author": "Communauté",
+  "require": "4.4",
+  "category": "devicecommunication",
+  "hasDependency": false,
+  "hasOwnDeamon": false,
+  "maxDependancyInstallTime": 0,
+  "documentation": "",
+  "changelog": "",
+  "language": ["fr_FR"]
+}
