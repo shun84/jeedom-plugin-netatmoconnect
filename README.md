@@ -10,6 +10,7 @@ Plugin [Jeedom](https://www.jeedom.com) pour les appareils Netatmo et Legrand «
 
 ## Sommaire
 
+- [Aperçu](#aperçu)
 - [Appareils pris en charge](#appareils-pris-en-charge)
 - [Installation](#installation)
 - [Connexion à Netatmo](#connexion-à-netatmo)
@@ -19,6 +20,30 @@ Plugin [Jeedom](https://www.jeedom.com) pour les appareils Netatmo et Legrand «
 - [Dépannage](#dépannage)
 - [Développement](#développement)
 - [Licence](#licence)
+
+## Aperçu
+
+Captures réalisées avec les widgets du plugin et des données de démonstration : noms, mesures et images sont fictifs.
+
+### Chauffage et climatisation
+
+![Widgets thermostat, climatisation, fil pilote et maison](docs/images/chauffage.png)
+
+### Météo
+
+![Widgets extérieur, intérieur, vent et pluie](docs/images/meteo.png)
+
+### Home + Control et État Netatmo
+
+![Widgets prise, compteur, éclairage, ventilation, volet et État Netatmo](docs/images/home-control.png)
+
+### Home + Security
+
+![Widgets caméra, sonnette, détecteur de fumée, personnes et capteur d'ouverture](docs/images/home-security.png)
+
+### Événements d'une caméra
+
+<img src="docs/images/evenements.png" alt="Fenêtre des derniers événements d'une caméra" width="420">
 
 ## Appareils pris en charge
 
@@ -138,6 +163,7 @@ netatmoconnect/
 │   ├── js/         page du plugin et widgets (PC et mobile)
 │   └── php/        page du plugin
 ├── docs/fr_FR/     documentation et changelog
+├── docs/images/    captures du README
 ├── plugin_info/    description, configuration, installation
 └── 3rdparty/       hls.js (lecture du direct)
 ```
