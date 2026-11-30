@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6
+- Documentation : captures des widgets dans le README (données de démonstration)
+- Aucun changement de fonctionnement du plugin
+
 ## 0.5
 - Home + Security (facultatif) : caméras, sonnette, détecteurs de fumée et de CO, capteurs d'ouverture, sirène, présence des personnes
 - Catégories Jeedom attribuées automatiquement (une seule fois, un choix manuel est conservé)
